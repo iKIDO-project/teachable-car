@@ -1,0 +1,27 @@
+.release {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	justify-content: center;
+	align-items: center;
+
+	& h3 {
+		padding: 0 3rem;
+	}
+
+	& textarea {
+		width: 75%;
+
+		background-color: inherit;
+	}
+	& .release-textarea {
+		height: 6lh;
+		border-radius: 10px;
+		overflow-y: scroll;
+	}
+	& .release-name,
+	.release-creator {
+		height: 1.5lh;
+		border-radius: 10px;
+	}
+}

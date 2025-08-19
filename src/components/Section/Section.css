@@ -1,0 +1,42 @@
+.section {
+	flex: 1;
+	transition: flex 0.3s;
+	position: relative;
+	overflow-x: hidden;
+	overflow-y: scroll;
+
+	/* min-width: calc((100vw / 5) - 10rem); */
+
+	container-type: inline-size;
+
+	filter: blur(.5px);
+
+	&::before {
+		content: '';
+		width: 100%;
+		height: 100%;
+		background-color: hsla(var(--color-raw-dark), .3);
+		position: absolute;
+		z-index: 99999;
+	}
+
+	& .section-title {
+		text-align: center;
+		margin: 1rem 0 2rem 0;
+	}
+
+	&.active-section {
+		flex-grow: 1.75;
+		filter: none;
+		/* flex: 2; */
+		&::before {
+			content: none;
+		}
+	}
+}
+
+@container (width < 400px) {
+	h3 {
+		font-size: 1.15rem !important;
+	}
+}
